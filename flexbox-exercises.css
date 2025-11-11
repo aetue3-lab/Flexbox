@@ -1,0 +1,138 @@
+/*
+
+Properties to use:
+- display
+- flex-direction
+- justify-content
+- align-items
+- gap
+- order
+- flex-grow
+
+- padding
+
+*/
+
+/* Your code here... */
+
+.example {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 16px;
+}
+
+header {
+  width: 100%;
+  background-color: #2c4b63;   
+  padding: 20px 40px;          
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;      
+}
+
+header nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+header nav ul li {
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+#alignment .content {
+  display: flex;
+  justify-content: flex-start;   
+  align-items: flex-start;
+  gap: 400px;                     
+  max-width: 1350px;             
+  margin: 0 auto;                
+  padding-right: 30px;           
+}
+
+#alignment .sub-section {
+  flex: none;
+  width: 600px;                  
+}
+
+#alignment .justify-content {
+  display: flex;
+  gap: 14px;
+  padding: 14px 16px;
+  width: 465px;                  
+  box-sizing: border-box;
+  background: #ecf0f1;           
+  border-radius: 4px;
+  margin-top: 8px;               
+  flex: none;                    
+}
+
+#alignment .align-items {
+  display: flex;
+  gap: 8px;
+  padding: 14px 16px;
+  width: 390px;                  
+  box-sizing: border-box;
+  background: #ecf0f1;           
+  border-radius: 4px;
+  margin-top: 8px;              
+  flex: none;        
+}
+
+#alignment .justify-content {
+  justify-content: space-between; 
+  align-items: center;
+  height: 86px;                   
+}
+
+#alignment .align-items {
+  justify-content: left;       
+  align-items: center;            
+  height: 140px;                   
+}
+
+#alignment .sub-section,
+#alignment .example {
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.flex-grow {
+  display: flex;
+  gap: 16px;
+}
+
+.grow-1 {
+  flex-grow: 1;
+}
+
+.grow-2 {
+  flex-grow: 2;
+}
+
+.order {
+  display: flex;
+  gap: 12px;
+}
+
+.order-1 {
+  order: 1;
+}
+
+.order-2 {
+  order: 2;
+}
+
+.order-3 {
+  order: 3;
+}
